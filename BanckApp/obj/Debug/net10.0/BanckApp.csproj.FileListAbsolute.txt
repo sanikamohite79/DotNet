@@ -12,3 +12,4 @@ C:\Users\sanik\OneDrive\Desktop\TAP\.Net\BanckApp\obj\Debug\net10.0\refint\Banck
 C:\Users\sanik\OneDrive\Desktop\TAP\.Net\BanckApp\obj\Debug\net10.0\BanckApp.pdb
 C:\Users\sanik\OneDrive\Desktop\TAP\.Net\BanckApp\obj\Debug\net10.0\BanckApp.genruntimeconfig.cache
 C:\Users\sanik\OneDrive\Desktop\TAP\.Net\BanckApp\obj\Debug\net10.0\ref\BanckApp.dll
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\BanckApp\obj\Debug\net10.0\BanckApp.sourcelink.json
