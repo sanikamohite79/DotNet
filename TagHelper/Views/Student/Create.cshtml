@@ -1,0 +1,44 @@
+
+@model Student
+
+<h1>Create Student</h1>
+
+<form asp-controller="Student"
+      asp-action="Save"
+      method="post">
+
+    <div>
+        <label asp-for="Name"></label>
+
+        <input asp-for="Name" />
+
+        <span asp-validation-for="Name"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label asp-for="Email"></label>
+
+        <input asp-for="Email" />
+
+        <span asp-validation-for="Email"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label asp-for="Country"></label>
+
+        <select asp-for="Country"
+                asp-items="Model.Countries">
+        </select>
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Save
+    </button>
+
+</form>
