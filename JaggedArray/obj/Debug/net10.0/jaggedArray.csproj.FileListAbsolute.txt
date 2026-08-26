@@ -12,3 +12,4 @@ C:\Users\sanik\OneDrive\Desktop\TAP\.Net\jaggedArray\obj\Debug\net10.0\refint\ja
 C:\Users\sanik\OneDrive\Desktop\TAP\.Net\jaggedArray\obj\Debug\net10.0\jaggedArray.pdb
 C:\Users\sanik\OneDrive\Desktop\TAP\.Net\jaggedArray\obj\Debug\net10.0\jaggedArray.genruntimeconfig.cache
 C:\Users\sanik\OneDrive\Desktop\TAP\.Net\jaggedArray\obj\Debug\net10.0\ref\jaggedArray.dll
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\JaggedArray\obj\Debug\net10.0\jaggedArray.sourcelink.json
