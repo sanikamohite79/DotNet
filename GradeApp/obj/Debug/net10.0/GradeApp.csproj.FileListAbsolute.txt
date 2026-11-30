@@ -1,0 +1,15 @@
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.AssemblyInfoInputs.cache
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.AssemblyInfo.cs
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.csproj.CoreCompileInputs.cache
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.sourcelink.json
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\bin\Debug\net10.0\GradeApp.exe
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\bin\Debug\net10.0\GradeApp.deps.json
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\bin\Debug\net10.0\GradeApp.runtimeconfig.json
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\bin\Debug\net10.0\GradeApp.dll
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\bin\Debug\net10.0\GradeApp.pdb
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.dll
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\refint\GradeApp.dll
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.pdb
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\GradeApp.genruntimeconfig.cache
+C:\Users\sanik\OneDrive\Desktop\TAP\.Net\GradeApp\obj\Debug\net10.0\ref\GradeApp.dll

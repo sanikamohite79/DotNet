@@ -1,0 +1,14 @@
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.AssemblyInfoInputs.cache
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.AssemblyInfo.cs
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.csproj.CoreCompileInputs.cache
+D:\TAP\DotNet\EventHandler\EventDemo\bin\Debug\net10.0\EventDemo.exe
+D:\TAP\DotNet\EventHandler\EventDemo\bin\Debug\net10.0\EventDemo.deps.json
+D:\TAP\DotNet\EventHandler\EventDemo\bin\Debug\net10.0\EventDemo.runtimeconfig.json
+D:\TAP\DotNet\EventHandler\EventDemo\bin\Debug\net10.0\EventDemo.dll
+D:\TAP\DotNet\EventHandler\EventDemo\bin\Debug\net10.0\EventDemo.pdb
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.dll
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\refint\EventDemo.dll
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.pdb
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\EventDemo.genruntimeconfig.cache
+D:\TAP\DotNet\EventHandler\EventDemo\obj\Debug\net10.0\ref\EventDemo.dll
