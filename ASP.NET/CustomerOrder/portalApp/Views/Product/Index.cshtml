@@ -1,0 +1,11 @@
+@using CustomerOrder.Models;
+<h2>Products</h2>
+
+@{
+    List<Product>  products = (List<Product>) ViewData[index: "allProducts"];
+        
+    foreach(Product p in products)
+    {
+        <p>@p.Title  @p.Price</p>
+    }
+}
