@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "EP/6EZgs8Go=",
+  "dgSpecHash": "S8xqYjaARtI=",
   "success": true,
-  "projectFilePath": "D:\\TAP\\DotNet\\RazorView and Indexer\\CustomerSolutions\\CustomerAPI\\CustomerAPI.csproj",
+  "projectFilePath": "D:\\TAP\\DotNet\\ASP.NET\\RazorView and Indexer\\CustomerSolutions\\CustomerAPI\\CustomerAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sanik\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
     "C:\\Users\\sanik\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"

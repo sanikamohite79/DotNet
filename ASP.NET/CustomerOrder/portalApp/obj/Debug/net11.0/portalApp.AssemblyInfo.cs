@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("portalApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0569acfc44b57f8074d59af140222d397a95caf5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d35336fc12f670ba3507926d696e6ae33a14fe1")]
 [assembly: System.Reflection.AssemblyProductAttribute("portalApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("portalApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

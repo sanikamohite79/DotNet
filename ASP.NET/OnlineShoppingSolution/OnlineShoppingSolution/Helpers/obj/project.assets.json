@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "Entities/1.0.0": {
@@ -33,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\TAP\\DotNet\\OnlineShoppingSolution\\OnlineShoppingSolution\\Helpers\\Helpers.csproj",
+      "projectUniqueName": "D:\\TAP\\DotNet\\ASP.NET\\OnlineShoppingSolution\\OnlineShoppingSolution\\Helpers\\Helpers.csproj",
       "projectName": "Helpers",
-      "projectPath": "D:\\TAP\\DotNet\\OnlineShoppingSolution\\OnlineShoppingSolution\\Helpers\\Helpers.csproj",
+      "projectPath": "D:\\TAP\\DotNet\\ASP.NET\\OnlineShoppingSolution\\OnlineShoppingSolution\\Helpers\\Helpers.csproj",
       "packagesPath": "C:\\Users\\sanik\\.nuget\\packages\\",
-      "outputPath": "D:\\TAP\\DotNet\\OnlineShoppingSolution\\OnlineShoppingSolution\\Helpers\\obj\\",
+      "outputPath": "D:\\TAP\\DotNet\\ASP.NET\\OnlineShoppingSolution\\OnlineShoppingSolution\\Helpers\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -56,10 +56,11 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "D:\\TAP\\DotNet\\OnlineShoppingSolution\\OnlineShoppingSolution\\Entities\\Entities.csproj": {
-              "projectPath": "D:\\TAP\\DotNet\\OnlineShoppingSolution\\OnlineShoppingSolution\\Entities\\Entities.csproj"
+            "D:\\TAP\\DotNet\\ASP.NET\\OnlineShoppingSolution\\OnlineShoppingSolution\\Entities\\Entities.csproj": {
+              "projectPath": "D:\\TAP\\DotNet\\ASP.NET\\OnlineShoppingSolution\\OnlineShoppingSolution\\Entities\\Entities.csproj"
             }
           }
         }
@@ -74,10 +75,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "imports": [
           "net461",
@@ -95,7 +97,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

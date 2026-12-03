@@ -1,0 +1,17 @@
+
+    [
+        {
+        "Id": 1,
+        "Username": "John Doe",
+        "Email": "john.doe@example.com",
+        "Password": "password123",
+        "ConfirmPassword": "password123"
+        },
+        {
+        "Id": 2,
+        "Username": "Jane Smith",
+        "Email": "john.doe@example.com",
+        "Password": "securepass456",
+        "ConfirmPassword": "securepass456"
+        }
+    ]

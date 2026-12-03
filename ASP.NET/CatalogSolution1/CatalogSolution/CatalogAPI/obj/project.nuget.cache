@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "aNDwvk3YVas=",
+  "dgSpecHash": "daYu1zD80N0=",
   "success": true,
-  "projectFilePath": "D:\\TAP\\DotNet\\CatalogSolution1\\CatalogSolution\\CatalogAPI\\CatalogAPI.csproj",
+  "projectFilePath": "D:\\TAP\\DotNet\\ASP.NET\\CatalogSolution1\\CatalogSolution\\CatalogAPI\\CatalogAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sanik\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
     "C:\\Users\\sanik\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"

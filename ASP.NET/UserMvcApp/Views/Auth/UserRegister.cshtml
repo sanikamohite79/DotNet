@@ -1,0 +1,70 @@
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow">
+
+                <div class="card-header bg-success text-white text-center">
+                    <h3>Register</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form asp-controller="Auth"
+                          asp-action="UserRegister"
+                          method="post">
+
+                        <div class="mb-3">
+                            <label class="form-label">Username</label>
+                            <input type="text"
+                                   name="Username"
+                                   class="form-control"
+                                   required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email"
+                                   name="Email"
+                                   class="form-control"
+                                   required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password"
+                                   name="Password"
+                                   class="form-control"
+                                   required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Confirm Password</label>
+                            <input type="password"
+                                   name="ConfirmPassword"
+                                   class="form-control"
+                                   required />
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit"
+                                    class="btn btn-success">
+                                Register
+                            </button>
+                        </div>
+
+                    </form>
+
+                    <p class="text-danger mt-3">
+                        @ViewBag.Message
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

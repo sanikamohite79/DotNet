@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "Microsoft.AspNetCore.OpenApi/10.0.1": {
@@ -89,11 +89,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\ProductCatalogAPI\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
+      "projectUniqueName": "D:\\TAP\\DotNet\\ASP.NET\\ProductCatalogAPI\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
       "projectName": "ProductCatalogAPI",
-      "projectPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\ProductCatalogAPI\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
+      "projectPath": "D:\\TAP\\DotNet\\ASP.NET\\ProductCatalogAPI\\ProductCatalogAPI\\ProductCatalogAPI.csproj",
       "packagesPath": "C:\\Users\\sanik\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\ProductCatalogAPI\\ProductCatalogAPI\\obj\\",
+      "outputPath": "D:\\TAP\\DotNet\\ASP.NET\\ProductCatalogAPI\\ProductCatalogAPI\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -112,6 +112,7 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {}
         }
@@ -126,10 +127,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": {
@@ -156,7 +158,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
