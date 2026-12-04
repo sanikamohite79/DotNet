@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HRAsyncLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d2395bb9e1cee25fb8a5baf8c2c80a7e68660a4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("HRAsyncLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HRAsyncLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

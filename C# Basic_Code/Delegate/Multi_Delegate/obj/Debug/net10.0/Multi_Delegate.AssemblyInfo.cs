@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Multi_Delegate")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9e7688c8df7b51c34921cf45dd37f938af36af2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Multi_Delegate")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Multi_Delegate")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "MyLibrary/1.0.0": {
@@ -33,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\MySolution\\MyApp\\MyApp.csproj",
+      "projectUniqueName": "D:\\TAP\\DotNet\\C# Basic_Code\\MySolution\\MyApp\\MyApp.csproj",
       "projectName": "MyApp",
-      "projectPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\MySolution\\MyApp\\MyApp.csproj",
+      "projectPath": "D:\\TAP\\DotNet\\C# Basic_Code\\MySolution\\MyApp\\MyApp.csproj",
       "packagesPath": "C:\\Users\\sanik\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\MySolution\\MyApp\\obj\\",
+      "outputPath": "D:\\TAP\\DotNet\\C# Basic_Code\\MySolution\\MyApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -56,10 +56,11 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\MySolution\\MyLibrary\\MyLibrary.csproj": {
-              "projectPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP\\.Net\\MySolution\\MyLibrary\\MyLibrary.csproj"
+            "D:\\TAP\\DotNet\\C# Basic_Code\\MySolution\\MyLibrary\\MyLibrary.csproj": {
+              "projectPath": "D:\\TAP\\DotNet\\C# Basic_Code\\MySolution\\MyLibrary\\MyLibrary.csproj"
             }
           }
         }
@@ -74,10 +75,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "imports": [
           "net461",
@@ -95,7 +97,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

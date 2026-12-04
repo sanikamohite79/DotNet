@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Delegate_Chaining")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6525ac0012fd851c1df3239be563eb8fe7c28ed0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Delegate_Chaining")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Delegate_Chaining")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

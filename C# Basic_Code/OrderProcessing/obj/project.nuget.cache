@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uuk7imk5H30=",
+  "dgSpecHash": "Fs+9MfqiR5M=",
   "success": true,
-  "projectFilePath": "D:\\TAP\\DotNet\\OrderProcessing\\OrderProcessing.csproj",
+  "projectFilePath": "D:\\TAP\\DotNet\\C# Basic_Code\\OrderProcessing\\OrderProcessing.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sanik\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0\\microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
     "C:\\Users\\sanik\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
@@ -12,9 +12,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "D:\\TAP\\DotNet\\OrderProcessing\\OrderProcessing.csproj",
+      "projectPath": "D:\\TAP\\DotNet\\C# Basic_Code\\OrderProcessing\\OrderProcessing.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\TAP\\DotNet\\OrderProcessing\\OrderProcessing.csproj",
+      "filePath": "D:\\TAP\\DotNet\\C# Basic_Code\\OrderProcessing\\OrderProcessing.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"

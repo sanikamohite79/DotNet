@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Test\\Test.csproj": {}
+    "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Test\\Test.csproj": {}
   },
   "projects": {
-    "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj": {
+    "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj",
+        "projectUniqueName": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj",
         "projectName": "Cataog",
-        "projectPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj",
+        "projectPath": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj",
         "packagesPath": "C:\\Users\\sanik\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Cataog\\obj\\",
+        "outputPath": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Cataog\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -30,6 +30,7 @@
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -44,10 +45,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "imports": [
             "net461",
@@ -65,7 +67,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -343,14 +345,14 @@
         }
       }
     },
-    "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Test\\Test.csproj": {
+    "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Test\\Test.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Test\\Test.csproj",
+        "projectUniqueName": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Test\\Test.csproj",
         "projectName": "Test",
-        "projectPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Test\\Test.csproj",
+        "projectPath": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Test\\Test.csproj",
         "packagesPath": "C:\\Users\\sanik\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Test\\obj\\",
+        "outputPath": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Test\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -369,10 +371,11 @@
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj": {
-                "projectPath": "C:\\Users\\sanik\\OneDrive\\Desktop\\TAP_GITHUB\\DotNet\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj"
+              "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj": {
+                "projectPath": "D:\\TAP\\DotNet\\C# Basic_Code\\IndexerApp\\DotNet_Oops\\ECommerce\\Cataog\\Cataog.csproj"
               }
             }
           }
@@ -387,10 +390,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "imports": [
             "net461",
@@ -408,7 +412,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
