@@ -24,17 +24,20 @@ public class AuthController : Controller
     }
 
     [HttpPost]
-    public IActionResult Login(LoginViewModel model)
+    public async Task<IActionResult> Login(LoginViewModel login, CancellationToken cancellationToken)
     {
-        if(model.Username=="ravi" && model.Password == "seed")
-        {
-            return RedirectToAction("Index","Dashboard");
-        }
-        
-        ViewBag.Message = "Invalid username or password";
+        var users = await Userservice.GetAllUsersAsync(new User { Username = login.Username });
+        var status = users?.FirstOrDefault(user => user.Username == login.Username);
 
-        return View();
+        if (status == null || login.Password != status.Password)
+        {
+            ViewBag.Message = "Invalid username or password";
+            return View(login);
+        }
+            
+        return RedirectToAction("Index", "Dashboard");
     }
+
 
     [HttpGet]
     public async Task<IActionResult> UserRegister()

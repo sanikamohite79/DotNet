@@ -11,10 +11,10 @@ public  class UserService : IUserService
         this._repository = repository;
     }
 
-    public async Task<List<User>> GetAllUsersAsync()
+    public async Task<List<User>> GetAllUsersAsync(User user)
     {
         List<User> users = new List<User>();
-        users = await this._repository.GetAllUsersAsync();
+        users = await this._repository.GetAllUsersAsync(user);
         return users;
     }
 

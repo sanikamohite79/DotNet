@@ -19,5 +19,12 @@
     "Email": "sanikamohite79@gmail.com",
     "Password": "123",
     "ConfirmPassword": "123"
+  },
+  {
+    "Id": 0,
+    "Username": "Roshan",
+    "Email": "roshanpatil79@gmail.com",
+    "Password": "123",
+    "ConfirmPassword": "123"
   }
 ]

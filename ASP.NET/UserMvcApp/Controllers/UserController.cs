@@ -15,10 +15,10 @@ using UserMvcApp.Models.Users;
         }
 
     [HttpGet]
-    public async Task<List<User>> GetAllUsers()
+    public async Task<List<User>> GetAllUsers(User user)
         {
             List<User> users = new List<User>();
-            users= await this._userService.GetAllUsersAsync();
+            users = await this._userService.GetAllUsersAsync(user);
             return users;
         }
 

@@ -6,7 +6,7 @@ public class UserRepository : IUserRepository
 {
     string filepath = @"D:\TAP\DotNet\ASP.NET\UserMvcApp\Data\UserResister.json";
 
-    public async Task<List<User>> GetAllUsersAsync()
+    public async Task<List<User>> GetAllUsersAsync(User user)
     {
         
         List<User> users = await Persistmanager.LoadAsync(filepath);
